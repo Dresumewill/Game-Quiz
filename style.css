@@ -1,0 +1,22 @@
+/* Basic reset */
+* ,{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    background-color: gray;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(red, green, blue, alpha);
+}
