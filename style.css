@@ -18,8 +18,11 @@ body {
 .container {
     background-color: gray;
     border-radius: 1rem;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
     position: relative;
+    width: 100%;
+    max-width: 600px;
+    overflow: hidden;
 }
 
 /* SCREEN */
@@ -29,6 +32,14 @@ body {
     text-align: center;
 }
 
-.screen-active {
+.screen.active {
     display: block;
+}
+
+/* START SCREEN */
+
+#start-screen h1 {
+    color: lightsalmon;
+    margin-bottom: 20rem;
+    font-size: 2.5rem;
 }
