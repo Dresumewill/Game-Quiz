@@ -1,5 +1,5 @@
 /* Basic reset */
-* ,{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -18,5 +18,17 @@ body {
 .container {
     background-color: gray;
     border-radius: 1rem;
-    box-shadow: 0 10px 30px rgba(red, green, blue, alpha);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+/* SCREEN */
+.screen {
+    display: none;
+    padding: 2rem;
+    text-align: center;
+}
+
+.screen-active {
+    display: block;
 }
